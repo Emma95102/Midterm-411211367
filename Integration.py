@@ -69,8 +69,8 @@ def delete_student():
     print('Following row is delete', delete)
     conn.commit()
 
-botton_remove = tk.Buttom(root, text='Remove', command =delete_student)
-botton_remove.pack(pady=25)
+botton_delete = tk.Buttom(root, text='Delete', command =delete_student)
+botton_delete.pack(pady=25)
 
 
 # new botton Overview
