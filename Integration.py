@@ -61,7 +61,16 @@ def overview_student():
     print (overview)
 
 
+def delete_student():
+    student_id = entry_id.get()
+    cursor.execute('SELECT * from DB_student where db_student_id = ?', (student_id ,))
+    delete = cursor.fetchall()
+    cursor.execute('DELETE from DB_student where db_student_id = ', (student_id ,))
+    print('Following row is delete', delete)
+    conn.commit()
 
+botton_delete = tk.Buttom(root, text='Delete', command =delete_student)
+botton_delete.pack(pady=25)
 
 
 # new botton Overview
